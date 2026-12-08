@@ -3,258 +3,84 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Omar Meneses | Desarrollador Web</title>
-
-  <!-- Tailwind CDN -->
+  <meta name="description" content="Portafolio de Omar Fernando Meneses Daza. Tecnólogo en Desarrollo de Software con experiencia en desarrollo web, soporte TI y administración de virtualización.">
+  <title>Omar Meneses | Desarrollo de Software e Infraestructura TI</title>
   <script src="https://cdn.tailwindcss.com"></script>
-   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
-
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@300;400;500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
-
-  <!-- Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-
-  <!-- EmailJS -->
   <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-
   <script>
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: {
-            display: ['Syne', 'sans-serif'],
-            mono: ['IBM Plex Mono', 'monospace'],
-            body: ['DM Sans', 'sans-serif'],
-          },
-          colors: {
-            'bg': '#070b12',
-            'surface': '#0d1420',
-            'surface2': '#111827',
-            'accent': '#38bdf8',
-            'accent2': '#0ea5e9',
-            'glow': '#38bdf8',
-            'muted': '#4b5563',
-            'subtle': '#1e293b',
-          },
-          animation: {
-            'fade-up': 'fadeUp 0.6s ease forwards',
-            'fade-in': 'fadeIn 0.8s ease forwards',
-            'blink': 'blink 1s step-end infinite',
-            'float': 'float 6s ease-in-out infinite',
-            'scan': 'scan 3s linear infinite',
-          },
+          fontFamily: { display: ['Syne', 'sans-serif'], mono: ['IBM Plex Mono', 'monospace'], body: ['DM Sans', 'sans-serif'] },
+          colors: { bg: '#070b12', surface: '#0d1420', surface2: '#111827', accent: '#38bdf8', accent2: '#0ea5e9', glow: '#38bdf8', muted: '#4b5563', subtle: '#1e293b' },
+          animation: { 'fade-up': 'fadeUp 0.6s ease forwards', 'fade-in': 'fadeIn 0.8s ease forwards', blink: 'blink 1s step-end infinite', float: 'float 6s ease-in-out infinite', scan: 'scan 3s linear infinite' },
           keyframes: {
-            fadeUp: {
-              '0%': { opacity: '0', transform: 'translateY(24px)' },
-              '100%': { opacity: '1', transform: 'translateY(0)' },
-            },
-            fadeIn: {
-              '0%': { opacity: '0' },
-              '100%': { opacity: '1' },
-            },
-            blink: {
-              '0%, 100%': { opacity: '1' },
-              '50%': { opacity: '0' },
-            },
-            float: {
-              '0%, 100%': { transform: 'translateY(0px)' },
-              '50%': { transform: 'translateY(-12px)' },
-            },
-            scan: {
-              '0%': { transform: 'translateY(-100%)' },
-              '100%': { transform: 'translateY(100vh)' },
-            },
-          },
+            fadeUp: { '0%': { opacity: '0', transform: 'translateY(24px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+            fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+            blink: { '0%, 100%': { opacity: '1' }, '50%': { opacity: '0' } },
+            float: { '0%, 100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(-12px)' } },
+            scan: { '0%': { transform: 'translateY(-100%)' }, '100%': { transform: 'translateY(100vh)' } }
+          }
         }
       }
     }
   </script>
-
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --accent: #38bdf8;
-      --bg: #070b12;
-      --surface: #0d1420;
-    }
-
+    :root { --accent: #38bdf8; --bg: #070b12; --surface: #0d1420; }
     html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'DM Sans', sans-serif;
-      background-color: var(--bg);
-      color: #e2e8f0;
-      overflow-x: hidden;
-    }
-
-    /* Grain overlay */
-    body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
-      pointer-events: none;
-      z-index: 9999;
-      opacity: 0.4;
-    }
-
-    /* Scrollbar */
-    ::-webkit-scrollbar { width: 4px; }
+    body { font-family: 'DM Sans', sans-serif; background-color: var(--bg); color: #e2e8f0; overflow-x: hidden; }
+    body::before { content: ''; position: fixed; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E"); pointer-events: none; z-index: 9999; opacity: 0.4; }
+    ::-webkit-scrollbar { inline-size: 4px; }
     ::-webkit-scrollbar-track { background: var(--bg); }
     ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
-
-    /* Nav */
-    #navbar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      padding: 1rem 2rem;
-      transition: all 0.3s ease;
-    }
-    #navbar.scrolled {
-      background: rgba(7, 11, 18, 0.95);
-      backdrop-filter: blur(20px);
-      border-bottom: 1px solid rgba(56, 189, 248, 0.1);
-    }
-
-    /* Glow effect */
+    #navbar { position: fixed; inset-block-start: 0; inset-inline-start: 0; inset-inline-end: 0; z-index: 1000; padding: 1rem 2rem; transition: all 0.3s ease; }
+    #navbar.scrolled { background: rgba(7, 11, 18, 0.95); backdrop-filter: blur(20px); border-block-end: 1px solid rgba(56, 189, 248, 0.1); }
     .glow-text { text-shadow: 0 0 40px rgba(56, 189, 248, 0.5); }
-    .glow-border { box-shadow: 0 0 20px rgba(56, 189, 248, 0.15), inset 0 0 20px rgba(56, 189, 248, 0.03); }
     .glow-accent { box-shadow: 0 0 30px rgba(56, 189, 248, 0.4); }
-
-    /* Hero grid pattern */
-    .hero-grid {
-      background-image: 
-        linear-gradient(rgba(56, 189, 248, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
-      background-size: 60px 60px;
-    }
-
-    /* Typed cursor */
-    .typed::after {
-      content: '|';
-      color: var(--accent);
-      animation: blink 1s step-end infinite;
-    }
-
-    /* Skill bar */
-    .skill-fill {
-      height: 2px;
-      background: linear-gradient(90deg, var(--accent), transparent);
-      transition: width 1.5s ease;
-    }
-
-    /* Card hover */
-    .card-hover {
-      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-    }
-    .card-hover:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 20px 60px rgba(56, 189, 248, 0.1);
-      border-color: rgba(56, 189, 248, 0.4) !important;
-    }
-
-    /* Timeline line */
-    .timeline-item::before {
-      content: '';
-      position: absolute;
-      left: -1px;
-      top: 8px;
-      width: 8px;
-      height: 8px;
-      background: var(--accent);
-      border-radius: 50%;
-      box-shadow: 0 0 10px var(--accent);
-    }
-
-    /* Mobile nav */
-    #mobile-nav {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(7, 11, 18, 0.98);
-      z-index: 999;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 2rem;
-    }
+    .hero-grid { background-image: linear-gradient(rgba(56, 189, 248, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(56, 189, 248, 0.03) 1px, transparent 1px); background-size: 60px 60px; }
+    .typed::after { content: '|'; color: var(--accent); animation: blink 1s step-end infinite; }
+    .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 60px rgba(56, 189, 248, 0.1); border-color: rgba(56, 189, 248, 0.4) !important; }
+    #mobile-nav { display: none; position: fixed; inset: 0; background: rgba(7, 11, 18, 0.98); z-index: 999; flex-direction: column; align-items: center; justify-content: center; gap: 2rem; }
     #mobile-nav.open { display: flex; }
-
-    /* Section reveal */
-    .reveal {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Gradient orbs */
-    .orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(80px);
-      pointer-events: none;
-    }
-
-    /* Accordion */
-    .acc-content { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; }
-    .acc-content.open { max-height: 600px; }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .orb { position: absolute; border-radius: 50%; filter: blur(80px); pointer-events: none; }
+    .acc-content { max-block-size: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; }
+    .acc-content.open { max-block-size: 1400px; }
     .acc-btn .chevron { transition: transform 0.3s ease; }
     .acc-btn.open .chevron { transform: rotate(180deg); }
-
-    /* Portfolio filter */
-    .filter-btn.active {
-      background: var(--accent);
-      color: #070b12;
-    }
-    .portfolio-item { transition: opacity 0.4s ease, transform 0.4s ease; }
-    .portfolio-item.hidden { opacity: 0; pointer-events: none; transform: scale(0.95); }
-
-    /* Form */
-    .form-input {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 8px;
-      color: #e2e8f0;
-      transition: border-color 0.3s, box-shadow 0.3s;
-      width: 100%;
-      padding: 0.75rem 1rem;
-      font-family: 'DM Sans', sans-serif;
-    }
-    .form-input:focus {
-      outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.1);
-    }
-
-    @media (max-width: 768px) {
-      h1.hero-title { font-size: 3rem !important; }
-    }
+    .filter-btn.active { background: var(--accent); color: #070b12; }
+    .portfolio-item.hidden { display: none; }
+    .form-input { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; color: #e2e8f0; transition: border-color 0.3s, box-shadow 0.3s; inline-size: 100%; padding: 0.75rem 1rem; font-family: 'DM Sans', sans-serif; }
+    .form-input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.1); }
+    .stack-carousel { overflow: hidden; padding-block: 12px; }
+    .stack-track { display: flex; gap: 1.25rem; width: max-content; animation: stack-scroll 38s linear infinite; padding-inline: 4px; }
+    .stack-carousel:hover .stack-track, .stack-carousel:focus-within .stack-track { animation-play-state: paused; }
+    @keyframes stack-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .stack-item { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; min-width: 104px; padding: 1rem 0.75rem; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; background: rgba(255,255,255,0.03); transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease; }
+    .stack-item:hover, .stack-item:focus-within { border-color: rgba(56,189,248,0.35); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.25); }
+    .stack-item img { width: auto; height: 34px; max-width: 96px; filter: grayscale(100%) brightness(0.85); transition: filter 0.25s ease, transform 0.25s ease; object-fit: contain; }
+    .stack-item:hover img, .stack-item:focus-within img { filter: grayscale(0%) brightness(1); transform: scale(1.06); }
+    .stack-item span { font-size: 11px; color: #94a3b8; font-family: 'IBM Plex Mono', monospace; text-align: center; line-height: 1.2; }
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(7,11,18,0.82); backdrop-filter: blur(6px); z-index: 2000; align-items: center; justify-content: center; padding: 1.5rem; }
+    .modal-overlay.open { display: flex; }
+    .modal-panel { background: #0d1420; border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; max-width: 760px; width: 100%; max-height: 90vh; overflow: auto; }
+    @media (prefers-reduced-motion: reduce) { .stack-track { animation: none; } .reveal { transition: none; opacity: 1; transform: none; } .animate-float, .animate-scan { animation: none; } }
+    @media (max-inline-size: 768px) { h1.hero-title { font-size: 3rem !important; } }
   </style>
 </head>
-
 <body class="bg-bg text-slate-300">
-
-  <!-- ===== NAVBAR ===== -->
   <nav id="navbar">
     <div class="max-w-7xl mx-auto flex items-center justify-between">
-      <a href="#hero" class="font-display font-bold text-white text-lg tracking-tight">
-        OM<span class="text-accent">.</span>
-      </a>
-      
-      <!-- Desktop nav -->
+      <a href="#hero" class="font-display font-bold text-white text-lg tracking-tight">OM<span class="text-accent">.</span></a>
       <ul class="hidden lg:flex items-center gap-8">
         <li><a href="#hero" class="nav-link font-mono text-xs text-slate-400 hover:text-accent transition-colors tracking-widest uppercase">Inicio</a></li>
         <li><a href="#about" class="nav-link font-mono text-xs text-slate-400 hover:text-accent transition-colors tracking-widest uppercase">Perfil</a></li>
@@ -264,15 +90,9 @@
         <li><a href="#certifications" class="nav-link font-mono text-xs text-slate-400 hover:text-accent transition-colors tracking-widest uppercase">Certificados</a></li>
         <li><a href="#contact" class="px-5 py-2 border border-accent text-accent font-mono text-xs tracking-widest uppercase hover:bg-accent hover:text-bg transition-all rounded">Contacto</a></li>
       </ul>
-
-      <!-- Hamburger -->
-      <button id="menu-btn" class="lg:hidden text-white text-2xl z-50 relative" onclick="toggleMenu()">
-        <i class="bi bi-list" id="menu-icon"></i>
-      </button>
+      <button id="menu-btn" class="lg:hidden text-white text-2xl z-50 relative" onclick="toggleMenu()" aria-label="Abrir menú"><i class="bi bi-list" id="menu-icon"></i></button>
     </div>
   </nav>
-
-  <!-- Mobile nav -->
   <div id="mobile-nav">
     <ul class="flex flex-col items-center gap-6 text-center">
       <li><a href="#hero" class="font-display text-2xl text-white hover:text-accent" onclick="toggleMenu()">Inicio</a></li>
@@ -285,156 +105,77 @@
     </ul>
   </div>
 
-  <!-- ===== HERO ===== -->
   <section id="hero" class="hero-grid relative min-h-screen flex items-center justify-center overflow-hidden">
-    <!-- Orbs -->
     <div class="orb w-96 h-96 bg-accent/10 top-1/4 -left-24"></div>
     <div class="orb w-64 h-64 bg-sky-800/20 bottom-1/4 right-0"></div>
-    
-    <!-- Scan line -->
-    <div class="absolute inset-0 pointer-events-none overflow-hidden opacity-20">
-      <div class="w-full h-px bg-gradient-to-r from-transparent via-accent to-transparent animate-scan"></div>
-    </div>
-
+    <div class="absolute inset-0 pointer-events-none overflow-hidden opacity-20"><div class="w-full h-px bg-gradient-to-r from-transparent via-accent to-transparent animate-scan"></div></div>
     <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
-      <!-- Status -->
       <div class="inline-flex items-center gap-2 mb-8 px-4 py-2 rounded-full border border-accent/20 bg-accent/5 backdrop-blur-sm">
         <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
         <span class="font-mono text-xs text-slate-400 tracking-widest uppercase">Disponible para trabajar</span>
       </div>
-
-      <h1 class="hero-title font-display font-extrabold text-6xl md:text-8xl text-white leading-none mb-4 tracking-tight">
-        Omar<br><span class="text-accent glow-text">Meneses</span>
-      </h1>
-
-      <p class="font-mono text-lg md:text-xl text-slate-400 mb-10">
-        Soy <span id="typed-text" class="text-accent typed"></span>
-      </p>
-
+      <h1 class="hero-title font-display font-extrabold text-6xl md:text-8xl text-white leading-none mb-4 tracking-tight">Omar<br><span class="text-accent glow-text">Meneses</span></h1>
+      <p class="font-mono text-lg md:text-xl text-slate-400 mb-10">Soy <span id="typed-text" class="text-accent typed"></span></p>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#portfolio" class="px-8 py-3 bg-accent text-bg font-display font-bold text-sm tracking-widest uppercase rounded hover:bg-sky-400 transition-all glow-accent">
-          Ver Portafolio
-        </a>
-        <a href="#contact" class="px-8 py-3 border border-white/20 text-white font-display font-bold text-sm tracking-widest uppercase rounded hover:border-accent hover:text-accent transition-all">
-          Contactarme
-        </a>
+        <a href="#portfolio" class="px-8 py-3 bg-accent text-bg font-display font-bold text-sm tracking-widest uppercase rounded hover:bg-sky-400 transition-all glow-accent">Ver Portafolio</a>
+        <a href="assets/docs/CV-Omar-Meneses.pdf" download class="px-8 py-3 border border-accent/50 text-accent font-display font-bold text-sm tracking-widest uppercase rounded hover:bg-accent hover:text-bg transition-all">Descargar CV</a>
+        <a href="#contact" class="px-8 py-3 border border-white/20 text-white font-display font-bold text-sm tracking-widest uppercase rounded hover:border-accent hover:text-accent transition-all">Contactarme</a>
       </div>
-
-      <!-- Social links -->
       <div class="flex items-center justify-center gap-5 mt-12">
-        <a href="https://www.linkedin.com/in/omar-fernando-meneses-daza/" target="_blank" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all">
-          <i class="bx bxl-linkedin text-lg"></i>
-        </a>
-        <a href="https://github.com/fernandomeneses99" target="_blank" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all">
-          <i class="bx bxl-github text-lg"></i>
-        </a>
-        <a href="https://wa.me/573133677048" target="_blank" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all">
-          <i class="bx bxl-whatsapp text-lg"></i>
-        </a>
-        <a href="https://www.instagram.com/fernando.meneses99/" target="_blank" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all">
-          <i class="bx bxl-instagram text-lg"></i>
-        </a>
-        <a href="https://www.facebook.com/fernando.meneses99" target="_blank" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all">
-          <i class="bx bxl-facebook text-lg"></i>
-        </a>
+        <a href="https://www.linkedin.com/in/omar-fernando-meneses-daza/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all" aria-label="LinkedIn"><i class="bx bxl-linkedin text-lg"></i></a>
+        <a href="https://github.com/fernandomeneses99" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all" aria-label="GitHub"><i class="bx bxl-github text-lg"></i></a>
+        <a href="https://wa.me/573133677048" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all" aria-label="WhatsApp"><i class="bx bxl-whatsapp text-lg"></i></a>
+        <a href="https://www.instagram.com/fernando.meneses99/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all" aria-label="Instagram"><i class="bx bxl-instagram text-lg"></i></a>
+        <a href="https://www.facebook.com/fernando.meneses99" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-400 hover:text-accent hover:border-accent transition-all" aria-label="Facebook"><i class="bx bxl-facebook text-lg"></i></a>
       </div>
     </div>
-
-    <!-- Scroll indicator -->
     <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-float">
       <span class="font-mono text-xs text-slate-600 tracking-widest uppercase">Scroll</span>
       <div class="w-px h-12 bg-gradient-to-b from-accent to-transparent"></div>
     </div>
   </section>
 
-  <!-- ===== STATS ===== -->
   <section class="py-12 border-y border-white/5">
     <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 lg:grid-cols-4 gap-8">
-      <div class="text-center reveal">
-        <div class="font-display font-extrabold text-4xl text-accent mb-1">2+</div>
-        <div class="font-mono text-xs text-slate-500 tracking-widest uppercase">Clientes Felices</div>
-      </div>
-      <div class="text-center reveal" style="transition-delay:.1s">
-        <div class="font-display font-extrabold text-4xl text-accent mb-1">2+</div>
-        <div class="font-mono text-xs text-slate-500 tracking-widest uppercase">Proyectos</div>
-      </div>
-      <div class="text-center reveal" style="transition-delay:.2s">
-        <div class="font-display font-extrabold text-4xl text-accent mb-1">1453</div>
-        <div class="font-mono text-xs text-slate-500 tracking-widest uppercase">Horas de Soporte</div>
-      </div>
-      <div class="text-center reveal" style="transition-delay:.3s">
-        <div class="font-display font-extrabold text-4xl text-accent mb-1">1</div>
-        <div class="font-mono text-xs text-slate-500 tracking-widest uppercase">Equipo de Trabajo</div>
-      </div>
+      <div class="text-center reveal"><div class="font-display font-extrabold text-4xl text-accent mb-1">2+</div><div class="font-mono text-xs text-slate-500 tracking-widest uppercase">Años de experiencia</div></div>
+      <div class="text-center reveal" style="transition-delay:.1s"><div class="font-display font-extrabold text-4xl text-accent mb-1">5</div><div class="font-mono text-xs text-slate-500 tracking-widest uppercase">Roles en TI</div></div>
+      <div class="text-center reveal" style="transition-delay:.2s"><div class="font-display font-extrabold text-4xl text-accent mb-1">2</div><div class="font-mono text-xs text-slate-500 tracking-widest uppercase">Áreas: Desarrollo e Infra</div></div>
+      <div class="text-center reveal" style="transition-delay:.3s"><div class="font-display font-extrabold text-4xl text-accent mb-1">CO</div><div class="font-mono text-xs text-slate-500 tracking-widest uppercase">Bogotá, Colombia</div></div>
     </div>
   </section>
 
   <main>
-
-    <!-- ===== ABOUT ===== -->
+    <!-- ABOUT -->
     <section id="about" class="py-24 px-6">
       <div class="max-w-7xl mx-auto">
-
-        <!-- Section label -->
         <div class="flex items-center gap-4 mb-16 reveal">
           <span class="font-mono text-accent text-sm">01.</span>
           <h2 class="font-display font-bold text-3xl text-white">Perfil Profesional</h2>
           <div class="flex-1 h-px bg-white/5 max-w-xs"></div>
         </div>
-
         <div class="grid lg:grid-cols-5 gap-16 items-start">
-          <!-- Photo -->
           <div class="lg:col-span-2 reveal">
             <div class="relative">
               <div class="absolute -inset-2 bg-accent/10 rounded-2xl blur-xl"></div>
-              <img src="assets/img/profile-img.jpg" alt="Omar Meneses" class="relative w-full max-w-sm mx-auto lg:mx-0 rounded-xl border border-white/10 object-cover aspect-square">
-              
+              <img src="assets/img/profile-img.jpg" alt="Foto de Omar Meneses" class="relative w-full max-w-sm mx-auto lg:mx-0 rounded-xl border border-white/10 object-cover aspect-square">
             </div>
           </div>
-
-          <!-- Info -->
           <div class="lg:col-span-3 reveal" style="transition-delay:.15s">
-            <h3 class="font-display font-bold text-2xl text-white mb-2">Desarrollador Web Jr</h3>
+            <h3 class="font-display font-bold text-2xl text-white mb-2">Desarrollo de Software e Infraestructura TI</h3>
             <p class="font-mono text-accent text-sm mb-6">Tecnólogo en Desarrollo de Software</p>
-
             <p class="text-slate-400 leading-relaxed mb-8">
-              Analista de Soporte Técnico y Desarrollador Junior con experiencia en soporte L1/L2, administración de usuarios en Microsoft Entra ID (Azure AD) y gestión de incidencias en Windows mediante ServiceDesk y Zoho Desk. Manejo de TeamViewer y Citrix Workspace. Diagnóstico de hardware, software y redes, implementación de soluciones, seguimiento de políticas de seguridad, con ITIL, enfoque en servicio al cliente y mejora continua.
+              Tecnólogo en Desarrollo de Software con experiencia en desarrollo web y operaciones de TI. He participado en proyectos web con PHP, MySQL, JavaScript y Bootstrap, y en roles de soporte técnico L1/L2 administrando usuarios en Microsoft Entra ID (Azure AD), Active Directory y gestión de incidencias sobre Windows. Actualmente me desempeño como Administrador de Virtualización Jr en HITSS Colombia / Claro, administrando entornos VMware y Hyper-V, monitoreo, respaldos y continuidad operativa en Windows Server y Linux.
             </p>
-
             <div class="grid sm:grid-cols-2 gap-4">
               <div class="flex flex-col gap-3">
-                <div class="flex items-center gap-3">
-                  <i class="bi bi-calendar3 text-accent text-sm"></i>
-                  <span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Cumpleaños</span>
-                  <span class="text-sm text-slate-300 ml-auto">2 Dic 1999</span>
-                </div>
-                <div class="flex items-center gap-3">
-                  <i class="bi bi-phone text-accent text-sm"></i>
-                  <span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Teléfono</span>
-                  <span class="text-sm text-slate-300 ml-auto">+57 313 367 7048</span>
-                </div>
-                <div class="flex items-center gap-3">
-                  <i class="bi bi-geo-alt text-accent text-sm"></i>
-                  <span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Ciudad</span>
-                  <span class="text-sm text-slate-300 ml-auto">Bogotá, Colombia</span>
-                </div>
+                <div class="flex items-center gap-3"><i class="bi bi-person-vcard text-accent text-sm"></i><span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Cédula</span><span class="text-sm text-slate-300 ml-auto">1054683665</span></div>
+                <div class="flex items-center gap-3"><i class="bi bi-phone text-accent text-sm"></i><span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Teléfono</span><span class="text-sm text-slate-300 ml-auto">+57 313 367 7048</span></div>
+                <div class="flex items-center gap-3"><i class="bi bi-geo-alt text-accent text-sm"></i><span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Ciudad</span><span class="text-sm text-slate-300 ml-auto">Bogotá, Colombia</span></div>
               </div>
               <div class="flex flex-col gap-3">
-                <div class="flex items-center gap-3">
-                  <i class="bi bi-person text-accent text-sm"></i>
-                  <span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Edad</span>
-                  <span class="text-sm text-slate-300 ml-auto" id="edad"></span>
-                </div>
-                <div class="flex items-center gap-3">
-                  <i class="bi bi-mortarboard text-accent text-sm"></i>
-                  <span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Grado</span>
-                  <span class="text-sm text-slate-300 ml-auto">Tecnólogo</span>
-                </div>
-                <div class="flex items-center gap-3">
-                  <i class="bi bi-envelope text-accent text-sm"></i>
-                  <span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Email</span>
-                  <span class="text-sm text-slate-300 ml-auto text-right">fernandomenesesda@gmail.com</span>
-                </div>
+                <div class="flex items-center gap-3"><i class="bi bi-person text-accent text-sm"></i><span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Edad</span><span class="text-sm text-slate-300 ml-auto" id="edad"></span></div>
+                <div class="flex items-center gap-3"><i class="bi bi-mortarboard text-accent text-sm"></i><span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Título</span><span class="text-sm text-slate-300 ml-auto">Tecnólogo en Desarrollo de Software</span></div>
+                <div class="flex items-center gap-3"><i class="bi bi-envelope text-accent text-sm"></i><span class="font-mono text-xs text-slate-500 uppercase tracking-widest">Email</span><span class="text-sm text-slate-300 ml-auto text-right">fernandomenesesda@gmail.com</span></div>
               </div>
             </div>
           </div>
@@ -442,151 +183,67 @@
       </div>
     </section>
 
-    <!-- ===== SKILLS ===== -->
+    <!-- SKILLS / STACK -->
     <section id="skills" class="py-20 px-6 bg-surface/50">
       <div class="max-w-7xl mx-auto">
-        <div class="flex items-center gap-4 mb-16 reveal">
+        <div class="flex items-center gap-4 mb-10 reveal">
           <span class="font-mono text-accent text-sm">02.</span>
           <h2 class="font-display font-bold text-3xl text-white">Stack Tecnológico</h2>
           <div class="flex-1 h-px bg-white/5 max-w-xs"></div>
         </div>
-      <!-- <div class="mt-16 space-y-12">-->
-
- <div class="mt-20">
-
-  <!-- GRID estilo skills -->
-  <div class="grid md:grid-cols-2 gap-10">
-
-    <!-- FRONTEND -->
-    <div class="reveal">
-      <div class="flex justify-between items-center mb-3">
-        <span class="font-display font-semibold text-white">Frontend</span>
-      </div>
-
-      <div class="flex flex-wrap gap-4">
-        <!-- item -->
-         <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/html5" class="h-6" />
+        <p class="text-slate-500 text-sm mb-8 reveal">Tecnologías y herramientas que uso en desarrollo e infraestructura. Pasa el cursor sobre cada icono para ver su color.</p>
+        <div class="stack-carousel overflow-hidden reveal" aria-label="Carrusel de tecnologías">
+          <div class="stack-track">
+            <!-- set 1 -->
+            <div class="stack-item"><img src="assets/img/icons/html5.svg" alt="HTML5" loading="lazy"><span>HTML5</span></div>
+            <div class="stack-item"><img src="assets/img/icons/javascript.svg" alt="JavaScript" loading="lazy"><span>JavaScript</span></div>
+            <div class="stack-item"><img src="assets/img/icons/bootstrap.svg" alt="Bootstrap" loading="lazy"><span>Bootstrap</span></div>
+            <div class="stack-item"><img src="assets/img/icons/tailwindcss.svg" alt="Tailwind CSS" loading="lazy"><span>Tailwind</span></div>
+            <div class="stack-item"><img src="assets/img/icons/php.svg" alt="PHP" loading="lazy"><span>PHP</span></div>
+            <div class="stack-item"><img src="assets/img/icons/python.svg" alt="Python" loading="lazy"><span>Python</span></div>
+            <div class="stack-item"><img src="assets/img/icons/dotnet.svg" alt=".NET" loading="lazy"><span>.NET</span></div>
+            <div class="stack-item"><img src="assets/img/icons/mysql.svg" alt="MySQL" loading="lazy"><span>MySQL</span></div>
+            <div class="stack-item"><img src="assets/img/icons/postgresql.svg" alt="PostgreSQL" loading="lazy"><span>PostgreSQL</span></div>
+            <div class="stack-item"><img src="assets/img/icons/linux.svg" alt="Linux" loading="lazy"><span>Linux</span></div>
+            <div class="stack-item"><img src="assets/img/icons/windows.svg" alt="Windows Server" loading="lazy"><span>Windows Server</span></div>
+            <div class="stack-item"><img src="assets/img/icons/vmware.svg" alt="VMware" loading="lazy"><span>VMware</span></div>
+            <div class="stack-item"><img src="assets/img/icons/hyperv.svg" alt="Hyper-V" loading="lazy"><span>Hyper-V</span></div>
+            <div class="stack-item"><img src="assets/img/icons/azuread.svg" alt="Azure AD / Entra ID" loading="lazy"><span>Azure AD</span></div>
+            <div class="stack-item"><img src="assets/img/icons/wordpress.svg" alt="WordPress" loading="lazy"><span>WordPress</span></div>
+            <div class="stack-item"><img src="assets/img/icons/git.svg" alt="Git" loading="lazy"><span>Git</span></div>
+            <div class="stack-item"><img src="assets/img/icons/github.svg" alt="GitHub" loading="lazy"><span>GitHub</span></div>
+            <div class="stack-item"><img src="assets/img/icons/jira.svg" alt="Jira" loading="lazy"><span>Jira</span></div>
+            <div class="stack-item"><img src="assets/img/icons/bmc.svg" alt="BMC Remedy" loading="lazy"><span>Remedy BMC</span></div>
+            <div class="stack-item"><img src="assets/img/icons/zoho.svg" alt="Zoho" loading="lazy"><span>Zoho</span></div>
+            <div class="stack-item"><img src="assets/img/icons/proactivanet.svg" alt="Proactivanet" loading="lazy"><span>Proactivanet</span></div>
+            <!-- set 2 (duplicate for seamless loop) -->
+            <div class="stack-item"><img src="assets/img/icons/html5.svg" alt="HTML5" loading="lazy"><span>HTML5</span></div>
+            <div class="stack-item"><img src="assets/img/icons/javascript.svg" alt="JavaScript" loading="lazy"><span>JavaScript</span></div>
+            <div class="stack-item"><img src="assets/img/icons/bootstrap.svg" alt="Bootstrap" loading="lazy"><span>Bootstrap</span></div>
+            <div class="stack-item"><img src="assets/img/icons/tailwindcss.svg" alt="Tailwind CSS" loading="lazy"><span>Tailwind</span></div>
+            <div class="stack-item"><img src="assets/img/icons/php.svg" alt="PHP" loading="lazy"><span>PHP</span></div>
+            <div class="stack-item"><img src="assets/img/icons/python.svg" alt="Python" loading="lazy"><span>Python</span></div>
+            <div class="stack-item"><img src="assets/img/icons/dotnet.svg" alt=".NET" loading="lazy"><span>.NET</span></div>
+            <div class="stack-item"><img src="assets/img/icons/mysql.svg" alt="MySQL" loading="lazy"><span>MySQL</span></div>
+            <div class="stack-item"><img src="assets/img/icons/postgresql.svg" alt="PostgreSQL" loading="lazy"><span>PostgreSQL</span></div>
+            <div class="stack-item"><img src="assets/img/icons/linux.svg" alt="Linux" loading="lazy"><span>Linux</span></div>
+            <div class="stack-item"><img src="assets/img/icons/windows.svg" alt="Windows Server" loading="lazy"><span>Windows Server</span></div>
+            <div class="stack-item"><img src="assets/img/icons/vmware.svg" alt="VMware" loading="lazy"><span>VMware</span></div>
+            <div class="stack-item"><img src="assets/img/icons/hyperv.svg" alt="Hyper-V" loading="lazy"><span>Hyper-V</span></div>
+            <div class="stack-item"><img src="assets/img/icons/azuread.svg" alt="Azure AD / Entra ID" loading="lazy"><span>Azure AD</span></div>
+            <div class="stack-item"><img src="assets/img/icons/wordpress.svg" alt="WordPress" loading="lazy"><span>WordPress</span></div>
+            <div class="stack-item"><img src="assets/img/icons/git.svg" alt="Git" loading="lazy"><span>Git</span></div>
+            <div class="stack-item"><img src="assets/img/icons/github.svg" alt="GitHub" loading="lazy"><span>GitHub</span></div>
+            <div class="stack-item"><img src="assets/img/icons/jira.svg" alt="Jira" loading="lazy"><span>Jira</span></div>
+            <div class="stack-item"><img src="assets/img/icons/bmc.svg" alt="BMC Remedy" loading="lazy"><span>Remedy BMC</span></div>
+            <div class="stack-item"><img src="assets/img/icons/zoho.svg" alt="Zoho" loading="lazy"><span>Zoho</span></div>
+            <div class="stack-item"><img src="assets/img/icons/proactivanet.svg" alt="Proactivanet" loading="lazy"><span>Proactivanet</span></div>
+          </div>
         </div>
-
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/javascript/0066FF" class="h-6" />
-        </div>
-
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/bootstrap/7952B3" class="h-6" />
-        </div>
-
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/tailwindcss/38BDF8" class="h-6" />
-        </div>
-
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition bg-black">
-          <img src="https://cdn.simpleicons.org/nextdotjs/ffffff" class="h-6" />
-        </div>
-      </div>
-    </div>
-
-    <!-- BACKEND -->
-    <div class="reveal" style="transition-delay:.05s">
-      <div class="flex justify-between items-center mb-3">
-        <span class="font-display font-semibold text-white">Backend</span>
-      </div>
-
-      <div class="flex flex-wrap gap-4">
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/php/777BB4" class="h-6" />
-        </div>
-
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/python/3776AB" class="h-6" />
-        </div>
-
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/dotnet/512BD4" class="h-6" />
-        </div>
-      </div>
-    </div>
-
-    <!-- BASE DE DATOS -->
-    <div class="reveal" style="transition-delay:.1s">
-      <div class="flex justify-between items-center mb-3">
-        <span class="font-display font-semibold text-white">Bases de datos</span>
-      </div>
-
-      <div class="flex flex-wrap gap-4">
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/mysql/4479A1" class="h-6" />
-        </div>
-
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/postgresql/4169E1" class="h-6" />
-        </div>
-      </div>
-    </div>
-
-    <!-- INFRAESTRUCTURA -->
-    <div class="reveal" style="transition-delay:.15s">
-      <div class="flex justify-between items-center mb-3">
-        <span class="font-display font-semibold text-white">Infraestructura</span>
-      </div>
-
-      <div class="flex flex-wrap gap-4">
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/linux/FCC624" class="h-6" />
-        </div>
-      </div>
-    </div>
-
-    <!-- CMS -->
-    <div class="reveal" style="transition-delay:.2s">
-      <div class="flex justify-between items-center mb-3">
-        <span class="font-display font-semibold text-white">CMS</span>
-      </div>
-
-      <div class="flex flex-wrap gap-4">
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/wordpress/21759B" class="h-6" />
-        </div>
-      </div>
-    </div>
-
-    <!-- HERRAMIENTAS -->
-    <div class="reveal" style="transition-delay:.25s">
-      <div class="flex justify-between items-center mb-3">
-        <span class="font-display font-semibold text-white">Herramientas IT</span>
-      </div>
-
-      <div class="flex flex-wrap gap-4">
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/teamviewer/0E8EE9" class="h-6" />
-        </div>
-
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/bmcsoftware/FE5000" class="h-6" />
-        </div>
-      </div>
-    </div>
-
-    <!-- METODOLOGÍAS -->
-    <div class="reveal" style="transition-delay:.3s">
-      <div class="flex justify-between items-center mb-3">
-        <span class="font-display font-semibold text-white">Metodologías</span>
-      </div>
-
-      <div class="flex flex-wrap gap-4">
-        <div class="p-3 bg-white/5 border border-white/10 rounded-lg hover:scale-110 transition">
-          <img src="https://cdn.simpleicons.org/jira/0052CC" class="h-6" />
-        </div>
-      </div>
-    </div>
-
-  </div>
-</div>
       </div>
     </section>
 
-    <!-- ===== RESUME ===== -->
+    <!-- RESUME -->
     <section id="resume" class="py-24 px-6">
       <div class="max-w-7xl mx-auto">
         <div class="flex items-center gap-4 mb-16 reveal">
@@ -596,226 +253,136 @@
         </div>
 
         <div class="grid lg:grid-cols-2 gap-16">
-
-          <!-- Education -->
           <div class="reveal">
             <h3 class="font-display font-bold text-xl text-white mb-8 flex items-center gap-3">
               <i class="bi bi-mortarboard-fill text-accent"></i> Educación
             </h3>
-
             <div class="border-l border-white/10 pl-6 space-y-8">
-              <div class=" relative">
-                <span class="font-mono text-accent text-xs tracking-widest uppercase">2022 — 2025</span>
-                <h4 class="font-display font-semibold text-white mt-1">Tecnólogo en Desarrollo de Software</h4>
-                <p class="text-slate-500 text-sm mt-1">Servicio Nacional de Aprendizaje — SENA, Bogotá</p>
-              </div>
               <div class="relative">
-                <span class="font-mono text-accent text-xs tracking-widest uppercase">2018 — 2019</span>
-                <h4 class="font-display font-semibold text-white mt-1">Bachiller Académico</h4>
-                <p class="text-slate-500 text-sm mt-1">Centro de Estudios Técnicos, Antioquia</p>
+                <span class="font-mono text-accent text-xs tracking-widest uppercase">2022 - 2025</span>
+                <h4 class="font-display font-semibold text-white mt-1">Tecnólogo en Desarrollo de Software</h4>
+                <p class="text-slate-500 text-sm mt-1">Servicio Nacional de Aprendizaje (SENA), Bogotá</p>
               </div>
               <div class="relative">
                 <span class="font-mono text-accent text-xs tracking-widest uppercase">2023</span>
                 <h4 class="font-display font-semibold text-white mt-1">Variables y Estructuras de Control en Python</h4>
-                <p class="text-slate-500 text-sm mt-1">Servicio Nacional de Aprendizaje — SENA, Bogotá</p>
+                <p class="text-slate-500 text-sm mt-1">Servicio Nacional de Aprendizaje (SENA), Bogotá</p>
+              </div>
+              <div class="relative">
+                <span class="font-mono text-accent text-xs tracking-widest uppercase">2018 - 2019</span>
+                <h4 class="font-display font-semibold text-white mt-1">Bachiller Académico</h4>
+                <p class="text-slate-500 text-sm mt-1">Centro de Estudios Técnicos, Antioquia</p>
               </div>
             </div>
           </div>
 
-          <!-- Experience -->
           <div class="reveal" style="transition-delay:.15s">
             <h3 class="font-display font-bold text-xl text-white mb-8 flex items-center gap-3">
               <i class="bi bi-briefcase-fill text-accent"></i> Experiencia
             </h3>
-
             <div class="space-y-3">
 
-              <!-- Exp 1 -->
               <div class="border border-white/8 rounded-xl overflow-hidden bg-surface/30">
                 <button class="acc-btn w-full text-left p-5 flex justify-between items-start gap-3" onclick="toggleAcc(this)">
                   <div>
-                    <p class="font-display font-semibold text-white text-sm">Desarrollador Web Jr</p>
-                    <p class="font-mono text-xs text-accent mt-0.5">Dolphin Telecomunications — Jul 2024 / Ene 2025</p>
+                    <p class="font-display font-semibold text-white text-sm">Administrador de Virtualización Jr</p>
+                    <p class="font-mono text-xs text-accent mt-0.5">HITSS Colombia / Claro - Jul 2026 / Actualidad - Bogotá</p>
                   </div>
                   <i class="bi bi-chevron-down chevron text-slate-500 text-sm mt-1 flex-shrink-0"></i>
                 </button>
                 <div class="acc-content px-5 pb-0">
                   <ul class="space-y-2 pb-5">
-                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">›</span> Diseño y desarrollo de aplicaciones web dinámicas con CMS, PHP, MySQL, HTML, CSS y JavaScript.</li>
-                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">›</span> Interfaces responsivas con Bootstrap bajo metodología Scrum.</li>
-                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">›</span> Implementación de funcionalidades, resolución de errores y soporte al producto final.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Administración y monitoreo de plataformas virtualizadas (VMware y Hyper-V), asegurando disponibilidad, estabilidad y rendimiento de la infraestructura.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Creación, configuración y gestión de máquinas virtuales según requerimientos operativos.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Seguimiento de capacidad y rendimiento (CPU, memoria, almacenamiento) para prevenir incidentes.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Soporte a incidentes y requerimientos de infraestructura, garantizando continuidad operativa.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Ejecución de tareas de respaldo (backup), validación y recuperación básica en entornos virtuales.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Administración y soporte sobre sistemas Windows Server y Linux Server.</li>
                   </ul>
                 </div>
               </div>
 
-              <!-- Exp 2 -->
-              <div class="border border-white/8 rounded-xl overflow-hidden bg-surface/30">
-                <button class="acc-btn w-full text-left p-5 flex justify-between items-start gap-3" onclick="toggleAcc(this)">
-                  <div>
-                    <p class="font-display font-semibold text-white text-sm">Soporte Técnico Lvl II</p>
-                    <p class="font-mono text-xs text-accent mt-0.5">Evertec Colombia S.A.S — Mar 2025 / Jun 2025</p>
-                  </div>
-                  <i class="bi bi-chevron-down chevron text-slate-500 text-sm mt-1 flex-shrink-0"></i>
-                </button>
-                <div class="acc-content px-5 pb-0">
-                  <ul class="space-y-2 pb-5">
-                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">›</span> Gestión y administración de Active Directory.</li>
-                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">›</span> Atención y resolución de incidencias TI en entornos Windows, soporte local y remoto.</li>
-                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">›</span> Administración de bases de datos empresariales y documentación de procesos TI.</li>
-                  </ul>
-                </div>
-              </div>
-
-              <!-- Exp 3 -->
-              <div class="border border-white/8 rounded-xl overflow-hidden bg-surface/30">
-                <button class="acc-btn w-full text-left p-5 flex justify-between items-start gap-3" onclick="toggleAcc(this)">
-                  <div>
-                    <p class="font-display font-semibold text-white text-sm">Analista de Soporte TI</p>
-                    <p class="font-mono text-xs text-accent mt-0.5">Avalora — Jun 2025 / Nov 2025</p>
-                  </div>
-                  <i class="bi bi-chevron-down chevron text-slate-500 text-sm mt-1 flex-shrink-0"></i>
-                </button>
-                <div class="acc-content px-5 pb-0">
-                  <ul class="space-y-2 pb-5">
-                    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Garantizar el funcionamiento eficiente, seguro y continuo de los sistemas de información.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Atender solicitudes de soporte técnico de usuarios presenciales o remotos (Nivel 1 y 2).
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Instalar, configurar y mantener equipos de cómputo, impresoras y periféricos.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Diagnosticar y solucionar problemas de hardware y software.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Gestionar cuentas de usuario y accesos a sistemas corporativos.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Realizar mantenimiento preventivo a equipos informáticos.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Documentar incidencias, soluciones y actividades realizadas.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Asistir en la implementación de proyectos tecnológicos.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Velar por la seguridad básica de red y equipos.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Coordinar con proveedores para servicios y garantías técnicas.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Gestionar inventario de equipos y licencias de software.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Asegurar el cumplimiento de políticas internas y normativas externas.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Elaborar informes periódicos sobre procesos, incidencias y estado de los servicios.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-        <span class="text-accent mt-1">›</span>
-        Proponer e implementar mejoras continuas en sistemas, procesos y políticas tecnológicas.
-    </li>
-                  </ul>
-                </div>
-              </div>
- <!-- Exp 4 -->
               <div class="border border-white/8 rounded-xl overflow-hidden bg-surface/30">
                 <button class="acc-btn w-full text-left p-5 flex justify-between items-start gap-3" onclick="toggleAcc(this)">
                   <div>
                     <p class="font-display font-semibold text-white text-sm">Technical Support 2</p>
-                    <p class="font-mono text-xs text-accent mt-0.5">Indra Colombia S.A.S — Dic 2025 / Abr 2026</p>
+                    <p class="font-mono text-xs text-accent mt-0.5">Indra Colombia S.A.S - Dic 2025 / Abr 2026</p>
                   </div>
                   <i class="bi bi-chevron-down chevron text-slate-500 text-sm mt-1 flex-shrink-0"></i>
                 </button>
                 <div class="acc-content px-5 pb-0">
-  <ul class="space-y-2 pb-5">
-    
-    <li class="flex gap-2 text-sm text-slate-400">
-      <span class="text-accent mt-1">›</span>
-      Operación de sistemas y soporte tecnológico de recursos de software (SW), hardware (HW) y electrónica de red.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-      <span class="text-accent mt-1">›</span>
-      Atención al usuario (Service Desk) y soporte de puesto de trabajo, ofimática e infraestructura de movilidad, tanto de forma remota como presencial.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-      <span class="text-accent mt-1">›</span>
-      Control de inventarios, elaboración de informes técnicos y coordinación directa con proveedores de tecnología
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-      <span class="text-accent mt-1">›</span>
-      Monitorización, control y ejecución de sistemas, equipos e infraestructuras que soportan los servicios productivos.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-      <span class="text-accent mt-1">›</span>
-      Instalación, configuración, diagnóstico, mantenimiento y resolución de incidencias de HW, SW y redes.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-      <span class="text-accent mt-1">›</span>
-      Soporte remoto al usuario: recepción, diagnóstico y resolución de incidencias técnicas y funcionales de primer nivel.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-      <span class="text-accent mt-1">›</span>
-      Soporte microinformático in situ para diagnóstico y resolución de incidencias técnicas.
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-      <span class="text-accent mt-1">›</span>
-      Apoyo en implantación de aplicativos: formación a usuarios, atención y resolución de incidencias (helpdesk nivel 1).
-    </li>
-
-    <li class="flex gap-2 text-sm text-slate-400">
-      <span class="text-accent mt-1">›</span>
-      Administración de usuarios y permisos mediante Microsoft Entra ID (Azure AD) y sistemas de dominio Windows (Active Directory).
-    </li>
-
-  </ul>
-</div>
+                  <ul class="space-y-2 pb-5">
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Operación y soporte de recursos de software, hardware y red.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Atención de Service Desk y soporte de puesto de trabajo, ofimática e infraestructura de movilidad (remoto y presencial).</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Control de inventarios, informes técnicos y coordinación con proveedores tecnológicos.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Instalación, configuración, diagnóstico y mantenimiento de hardware, software y redes.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Soporte remoto y en sitio para diagnóstico y resolución de incidencias.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Administración de usuarios y permisos en Microsoft Entra ID (Azure AD) y Active Directory.</li>
+                  </ul>
+                </div>
               </div>
+
+              <div class="border border-white/8 rounded-xl overflow-hidden bg-surface/30">
+                <button class="acc-btn w-full text-left p-5 flex justify-between items-start gap-3" onclick="toggleAcc(this)">
+                  <div>
+                    <p class="font-display font-semibold text-white text-sm">Analista de Soporte TI</p>
+                    <p class="font-mono text-xs text-accent mt-0.5">Avalora - Jun 2025 / Nov 2025</p>
+                  </div>
+                  <i class="bi bi-chevron-down chevron text-slate-500 text-sm mt-1 flex-shrink-0"></i>
+                </button>
+                <div class="acc-content px-5 pb-0">
+                  <ul class="space-y-2 pb-5">
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Atención de solicitudes de soporte técnico presencial y remoto (nivel 1 y 2).</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Instalación, configuración y mantenimiento de equipos de cómputo, impresoras y periféricos.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Diagnóstico y solución de problemas de hardware y software.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Gestión de cuentas de usuario y accesos a sistemas corporativos.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Documentación de incidencias, mantenimiento preventivo e inventario de equipos y licencias.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Coordinación con proveedores y seguimiento a políticas de seguridad y cumplimiento.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="border border-white/8 rounded-xl overflow-hidden bg-surface/30">
+                <button class="acc-btn w-full text-left p-5 flex justify-between items-start gap-3" onclick="toggleAcc(this)">
+                  <div>
+                    <p class="font-display font-semibold text-white text-sm">Soporte Técnico Nivel II</p>
+                    <p class="font-mono text-xs text-accent mt-0.5">Evertec Colombia S.A.S - Mar 2025 / Jun 2025</p>
+                  </div>
+                  <i class="bi bi-chevron-down chevron text-slate-500 text-sm mt-1 flex-shrink-0"></i>
+                </button>
+                <div class="acc-content px-5 pb-0">
+                  <ul class="space-y-2 pb-5">
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Gestión y administración de Active Directory.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Atención y resolución de incidencias TI en entornos Windows, soporte local y remoto.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Administración de bases de datos empresariales y documentación de procesos TI.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="border border-white/8 rounded-xl overflow-hidden bg-surface/30">
+                <button class="acc-btn w-full text-left p-5 flex justify-between items-start gap-3" onclick="toggleAcc(this)">
+                  <div>
+                    <p class="font-display font-semibold text-white text-sm">Desarrollador Web Jr</p>
+                    <p class="font-mono text-xs text-accent mt-0.5">Dolphin Telecomunicaciones - Jul 2024 / Ene 2025</p>
+                  </div>
+                  <i class="bi bi-chevron-down chevron text-slate-500 text-sm mt-1 flex-shrink-0"></i>
+                </button>
+                <div class="acc-content px-5 pb-0">
+                  <ul class="space-y-2 pb-5">
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Desarrollo de aplicaciones web con CMS, PHP, MySQL, HTML, CSS y JavaScript.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Construcción de interfaces responsivas con Bootstrap bajo metodología Scrum.</li>
+                    <li class="flex gap-2 text-sm text-slate-400"><span class="text-accent mt-1">•</span>Implementación de funcionalidades, corrección de errores y soporte al producto final.</li>
+                  </ul>
+                </div>
+              </div>
+
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== PORTFOLIO ===== -->
+    <!-- PORTFOLIO -->
     <section id="portfolio" class="py-24 px-6 bg-surface/50">
       <div class="max-w-7xl mx-auto">
         <div class="flex items-center gap-4 mb-16 reveal">
@@ -824,111 +391,96 @@
           <div class="flex-1 h-px bg-white/5 max-w-xs"></div>
         </div>
 
-        <!-- Filters -->
         <div class="flex flex-wrap gap-2 mb-10 reveal">
           <button class="filter-btn active font-mono text-xs px-4 py-2 rounded border border-accent/30 text-slate-300 hover:text-bg transition-all" data-filter="*">Todo</button>
-          <button class="filter-btn font-mono text-xs px-4 py-2 rounded border border-white/10 text-slate-400 hover:border-accent/30 hover:text-accent transition-all" data-filter="filter-app">App</button>
           <button class="filter-btn font-mono text-xs px-4 py-2 rounded border border-white/10 text-slate-400 hover:border-accent/30 hover:text-accent transition-all" data-filter="filter-web">Web</button>
-          <button class="filter-btn font-mono text-xs px-4 py-2 rounded border border-white/10 text-slate-400 hover:border-accent/30 hover:text-accent transition-all" data-filter="filter-starup">StarUp</button>
+          <button class="filter-btn font-mono text-xs px-4 py-2 rounded border border-white/10 text-slate-400 hover:border-accent/30 hover:text-accent transition-all" data-filter="filter-app">App</button>
+          <button class="filter-btn font-mono text-xs px-4 py-2 rounded border border-white/10 text-slate-400 hover:border-accent/30 hover:text-accent transition-all" data-filter="filter-startup">Startup</button>
         </div>
 
-        <!-- Grid -->
-        <div class="grid md:grid-cols-3 gap-6">
-
+        <div class="grid md:grid-cols-3 gap-6" id="portfolio-grid">
           <div class="portfolio-item filter-web reveal">
-            <div class="card-hover rounded-xl overflow-hidden border border-white/8 bg-surface group cursor-pointer">
+            <button class="card-hover rounded-xl overflow-hidden border border-white/8 bg-surface group cursor-pointer w-full text-left" onclick="openProject('pizzahouse')">
               <div class="relative overflow-hidden aspect-[4/3]">
-                <img src="assets/img/portfolio/portfolio-1.jpg" alt="PizzaHouse" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-bg/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
-                  <a href="assets/img/portfolio/Krokori.jpg" class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-bg hover:scale-110 transition-transform">
-                    <i class="bi bi-zoom-in text-sm"></i>
-                  </a>
-                  <a href="https://fernandomeneses99.github.io/PizzaHouse/" class="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:scale-110 transition-transform">
-                    <i class="bi bi-arrow-up-right text-sm"></i>
-                  </a>
+                <img src="assets/img/portfolio/portfolio-1.jpg" alt="PizzaHouse" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                <div class="absolute inset-0 bg-bg/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <span class="font-mono text-xs text-white border border-white/30 px-4 py-2 rounded">Ver detalle</span>
                 </div>
               </div>
               <div class="p-5">
-                <span class="font-mono text-xs text-accent uppercase tracking-widest">Web</span>
-                <h4 class="font-display font-semibold text-white mt-1">PizzaHouse</h4>
+                <h4 class="font-display font-semibold text-white">PizzaHouse</h4>
               </div>
-            </div>
+            </button>
           </div>
 
-          <div class="portfolio-item filter-app reveal" style="transition-delay:.1s">
-            <div class="card-hover rounded-xl overflow-hidden border border-white/8 bg-surface group cursor-pointer">
+          <div class="portfolio-item filter-web reveal" style="transition-delay:.1s">
+            <button class="card-hover rounded-xl overflow-hidden border border-white/8 bg-surface group cursor-pointer w-full text-left" onclick="openProject('dolphin')">
               <div class="relative overflow-hidden aspect-[4/3]">
-                <img src="assets/img/portfolio/portfolio-2.jpg" alt="Dolphin Tele" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-bg/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
-                  <a href="assets/img/portfolio/dolphintele.jpg" class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-bg hover:scale-110 transition-transform">
-                    <i class="bi bi-zoom-in text-sm"></i>
-                  </a>
-                  <a href="https://dolphintele.com/" target="_blank" class="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:scale-110 transition-transform">
-                    <i class="bi bi-arrow-up-right text-sm"></i>
-                  </a>
+                <img src="assets/img/portfolio/portfolio-2.jpg" alt="Dolphin Telecomunicaciones" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                <div class="absolute inset-0 bg-bg/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <span class="font-mono text-xs text-white border border-white/30 px-4 py-2 rounded">Ver detalle</span>
                 </div>
               </div>
               <div class="p-5">
-                <span class="font-mono text-xs text-accent uppercase tracking-widest">App</span>
-                <h4 class="font-display font-semibold text-white mt-1">Dolphin Telecomunications</h4>
+                <h4 class="font-display font-semibold text-white">Dolphin Telecomunicaciones</h4>
               </div>
-            </div>
+            </button>
           </div>
 
-          <div class="portfolio-item filter-starup reveal" style="transition-delay:.2s">
-            <div class="card-hover rounded-xl overflow-hidden border border-white/8 bg-surface group cursor-pointer">
+          <div class="portfolio-item filter-startup reveal" style="transition-delay:.2s">
+            <button class="card-hover rounded-xl overflow-hidden border border-white/8 bg-surface group cursor-pointer w-full text-left" onclick="openProject('zentrosoft')">
               <div class="relative overflow-hidden aspect-[4/3]">
-                <img src="assets/img/portfolio/portfolio-details-1.png" alt="ZentroSoft" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-                <div class="absolute inset-0 bg-bg/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
-                  <a href="assets/img/portfolio/portfolio-details-3.png" class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-bg hover:scale-110 transition-transform">
-                    <i class="bi bi-zoom-in text-sm"></i>
-                  </a>
-                  <a href="https://zentrosoft.vercel.app/" class="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:scale-110 transition-transform">
-                    <i class="bi bi-arrow-up-right text-sm"></i>
-                  </a>
+                <img src="assets/img/portfolio/portfolio-details-1.png" alt="ZentroSoft S.A.S" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                <div class="absolute inset-0 bg-bg/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <span class="font-mono text-xs text-white border border-white/30 px-4 py-2 rounded">Ver detalle</span>
                 </div>
               </div>
               <div class="p-5">
-                <span class="font-mono text-xs text-accent uppercase tracking-widest">StarUp</span>
-                <h4 class="font-display font-semibold text-white mt-1">ZentroSoft S.A.S</h4>
-                <p class="text-slate-500 text-xs mt-1">Empresa de desarrollo de software especializada en soluciones innovadoras para la gestión empresarial.</p>
+                <h4 class="font-display font-semibold text-white">ZentroSoft S.A.S</h4>
               </div>
-            </div>
+            </button>
           </div>
+
           <div class="portfolio-item filter-web reveal" style="transition-delay:.3s">
-  <div class="card-hover rounded-xl overflow-hidden border border-white/8 bg-surface group cursor-pointer">
-    <div class="relative overflow-hidden aspect-[4/3]">
-      <img src="assets/img/portfolio/krokori-1.jpg" alt="Krokori" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
-      <div class="absolute inset-0 bg-bg/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
-        
-        <!-- Vista imagen -->
-        <a href="assets/img/portfolio/krokori-full.jpg" class="w-10 h-10 rounded-full bg-accent flex items-center justify-center text-bg hover:scale-110 transition-transform">
-          <i class="bi bi-zoom-in text-sm"></i>
-        </a>
-
-        <!-- Link proyecto -->
-        <a href="https://kinkfoodpizza.vercel.app/" target="_blank" class="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:scale-110 transition-transform">
-          <i class="bi bi-arrow-up-right text-sm"></i>
-        </a>
-
-      </div>
-    </div>
-
-    <div class="p-5">
-      <span class="font-mono text-xs text-accent uppercase tracking-widest">App</span>
-      <h4 class="font-display font-semibold text-white mt-1">Krokori</h4>
-      <p class="text-slate-500 text-xs mt-1">
-        Plataforma SaaS para gestión de restaurantes, menús, reservas y administración empresarial.
-      </p>
-    </div>
-  </div>
-</div>
-
+            <button class="card-hover rounded-xl overflow-hidden border border-white/8 bg-surface group cursor-pointer w-full text-left" onclick="openProject('krokori')">
+              <div class="relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/portfolio/krokori-1.jpg" alt="Krokori" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy">
+                <div class="absolute inset-0 bg-bg/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <span class="font-mono text-xs text-white border border-white/30 px-4 py-2 rounded">Ver detalle</span>
+                </div>
+              </div>
+              <div class="p-5">
+                <h4 class="font-display font-semibold text-white">Krokori</h4>
+              </div>
+            </button>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== SERVICES ===== -->
+    <!-- Project modal -->
+    <div id="project-modal" class="modal-overlay" aria-hidden="true">
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="flex items-center justify-between p-5 border-b border-white/10">
+          <div>
+            <p id="modal-category" class="font-mono text-xs text-accent uppercase tracking-widest mb-1"></p>
+            <h3 id="modal-title" class="font-display font-bold text-xl text-white"></h3>
+          </div>
+          <button onclick="closeProject()" class="text-slate-400 hover:text-white text-2xl leading-none" aria-label="Cerrar">&times;</button>
+        </div>
+        <div class="p-5">
+          <div class="rounded-lg border border-white/10 mb-5 overflow-auto max-h-[60vh] bg-bg/40">
+            <img id="modal-image" src="" alt="" class="w-full h-auto block">
+          </div>
+          <p id="modal-description" class="text-slate-400 text-sm leading-relaxed mb-5"></p>
+          <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 bg-accent text-bg font-display font-bold text-xs tracking-widest uppercase rounded hover:bg-sky-400 transition-all">
+            Ver proyecto <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
     <section id="services" class="py-24 px-6">
       <div class="max-w-7xl mx-auto">
         <div class="flex items-center gap-4 mb-16 reveal">
@@ -938,60 +490,41 @@
         </div>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-
           <div class="card-hover border border-white/8 rounded-xl p-6 bg-surface/30 reveal">
-            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4">
-              <i class="bi bi-briefcase text-accent"></i>
-            </div>
-            <h4 class="font-display font-semibold text-white mb-2">Creación de Landing Pages</h4>
-            <p class="text-slate-500 text-sm leading-relaxed">Diseño, desarrollo e implementación de páginas de aterrizaje enfocadas en la conversión y CTAs efectivas.</p>
+            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4"><i class="bi bi-hdd-network text-accent"></i></div>
+            <h4 class="font-display font-semibold text-white mb-2">Administración de virtualización</h4>
+            <p class="text-slate-500 text-sm leading-relaxed">Gestión de máquinas virtuales en VMware y Hyper-V, monitoreo de recursos, respaldos y soporte a la operación de la plataforma.</p>
           </div>
-
-          <div class="card-hover border border-white/8 rounded-xl p-6 bg-surface/30 reveal" style="transition-delay:.1s">
-            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4">
-              <i class="bi bi-search text-accent"></i>
-            </div>
-            <h4 class="font-display font-semibold text-white mb-2">Optimización SEO</h4>
-            <p class="text-slate-500 text-sm leading-relaxed">Implementación de prácticas SEO on-page, etiquetas meta, estructuras de encabezados, optimización de imágenes y contenido.</p>
-          </div>
-
-          <div class="card-hover border border-white/8 rounded-xl p-6 bg-surface/30 reveal" style="transition-delay:.2s">
-            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4">
-              <i class="bi bi-bar-chart text-accent"></i>
-            </div>
-            <h4 class="font-display font-semibold text-white mb-2">Consultoría y Capacitación</h4>
-            <p class="text-slate-500 text-sm leading-relaxed">Asesoramiento para pequeñas empresas y emprendedores sobre presencia web y herramientas como WordPress.</p>
-          </div>
-
           <div class="card-hover border border-white/8 rounded-xl p-6 bg-surface/30 reveal" style="transition-delay:.05s">
-            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4">
-              <i class="bi bi-tools text-accent"></i>
-            </div>
-            <h4 class="font-display font-semibold text-white mb-2">Soporte Técnico</h4>
-            <p class="text-slate-500 text-sm leading-relaxed">Resolución de problemas en sitios web, configuración de dominios, hosting y correos electrónicos.</p>
+            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4"><i class="bi bi-tools text-accent"></i></div>
+            <h4 class="font-display font-semibold text-white mb-2">Soporte técnico TI</h4>
+            <p class="text-slate-500 text-sm leading-relaxed">Atención de incidencias L1/L2 en entornos Windows y Linux, soporte remoto/presencial y diagnóstico de hardware y software.</p>
           </div>
-
+          <div class="card-hover border border-white/8 rounded-xl p-6 bg-surface/30 reveal" style="transition-delay:.1s">
+            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4"><i class="bi bi-person-lock text-accent"></i></div>
+            <h4 class="font-display font-semibold text-white mb-2">Gestión de usuarios y accesos</h4>
+            <p class="text-slate-500 text-sm leading-relaxed">Administración de cuentas y permisos en Microsoft Entra ID (Azure AD) y Active Directory, con seguimiento a políticas de seguridad.</p>
+          </div>
           <div class="card-hover border border-white/8 rounded-xl p-6 bg-surface/30 reveal" style="transition-delay:.15s">
-            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4">
-              <i class="bi bi-code-slash text-accent"></i>
-            </div>
-            <h4 class="font-display font-semibold text-white mb-2">Desarrollo Frontend</h4>
-            <p class="text-slate-500 text-sm leading-relaxed">Creación de interfaces con Bootstrap e implementación de componentes interactivos con JavaScript.</p>
+            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4"><i class="bi bi-code-slash text-accent"></i></div>
+            <h4 class="font-display font-semibold text-white mb-2">Desarrollo web</h4>
+            <p class="text-slate-500 text-sm leading-relaxed">Desarrollo de aplicaciones y sitios web con PHP, MySQL, JavaScript, HTML/CSS y Bootstrap, enfocados en funcionalidad y mantenimiento.</p>
           </div>
-
+          <div class="card-hover border border-white/8 rounded-xl p-6 bg-surface/30 reveal" style="transition-delay:.2s">
+            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4"><i class="bi bi-speedometer2 text-accent"></i></div>
+            <h4 class="font-display font-semibold text-white mb-2">Monitoreo y continuidad operativa</h4>
+            <p class="text-slate-500 text-sm leading-relaxed">Seguimiento de capacidad y rendimiento, gestión de backups y documentación de procesos para mantener la disponibilidad de servicios.</p>
+          </div>
           <div class="card-hover border border-white/8 rounded-xl p-6 bg-surface/30 reveal" style="transition-delay:.25s">
-            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4">
-              <i class="bi bi-arrow-repeat text-accent"></i>
-            </div>
-            <h4 class="font-display font-semibold text-white mb-2">Mantenimiento Web</h4>
-            <p class="text-slate-500 text-sm leading-relaxed">Actualización de contenido, corrección de errores, optimización de velocidad y actualización de temas o plugins.</p>
+            <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center mb-4"><i class="bi bi-arrow-repeat text-accent"></i></div>
+            <h4 class="font-display font-semibold text-white mb-2">Mantenimiento y mejora de sistemas</h4>
+            <p class="text-slate-500 text-sm leading-relaxed">Actualización de aplicaciones web, corrección de errores, optimización básica y soporte continuo a soluciones existentes.</p>
           </div>
-
         </div>
       </div>
     </section>
 
-    <!-- ===== CERTIFICATIONS ===== -->
+    <!-- CERTIFICATIONS -->
     <section id="certifications" class="py-24 px-6 bg-surface/50">
       <div class="max-w-7xl mx-auto">
         <div class="flex items-center gap-4 mb-16 reveal">
@@ -999,13 +532,14 @@
           <h2 class="font-display font-bold text-3xl text-white">Certificados</h2>
           <div class="flex-1 h-px bg-white/5 max-w-xs"></div>
         </div>
-
         <div class="flex justify-center reveal">
-          <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="195122de-8e95-4096-be8b-1cc122f44991" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+          <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="195122de-8e95-4096-be8b-1cc122f44991" data-share-badge-host="https://www.credly.com"></div>
+          <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+        </div>
       </div>
     </section>
 
-    <!-- ===== CONTACT ===== -->
+    <!-- CONTACT -->
     <section id="contact" class="py-24 px-6">
       <div class="max-w-7xl mx-auto">
         <div class="flex items-center gap-4 mb-16 reveal">
@@ -1013,115 +547,68 @@
           <h2 class="font-display font-bold text-3xl text-white">Contacto</h2>
           <div class="flex-1 h-px bg-white/5 max-w-xs"></div>
         </div>
-
         <div class="grid lg:grid-cols-5 gap-12">
-          <!-- Info -->
           <div class="lg:col-span-2 space-y-8 reveal">
-            <p class="text-slate-400 leading-relaxed">¿Tienes un proyecto en mente? Me gustaría escucharte. Envíame un mensaje y te responderé lo antes posible.</p>
-            
+            <p class="text-slate-400 leading-relaxed">¿Tienes una vacante o un proyecto en mente? Escríbeme y te responderé lo antes posible.</p>
             <div class="space-y-5">
               <div class="flex items-center gap-4 group">
-                <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center group-hover:bg-accent/20 transition-colors">
-                  <i class="bi bi-geo-alt text-accent"></i>
-                </div>
-                <div>
-                  <p class="font-mono text-xs text-slate-500 uppercase tracking-widest">Dirección</p>
-                  <p class="text-slate-300 text-sm">Dg 146 #136a-59 Suba, Bogotá</p>
-                </div>
+                <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center group-hover:bg-accent/20 transition-colors"><i class="bi bi-geo-alt text-accent"></i></div>
+                <div><p class="font-mono text-xs text-slate-500 uppercase tracking-widest">Dirección</p><p class="text-slate-300 text-sm">Dg 146 #136a-59 Suba, Bogotá</p></div>
               </div>
               <div class="flex items-center gap-4 group">
-                <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center group-hover:bg-accent/20 transition-colors">
-                  <i class="bi bi-envelope text-accent"></i>
-                </div>
-                <div>
-                  <p class="font-mono text-xs text-slate-500 uppercase tracking-widest">Email</p>
-                  <p class="text-slate-300 text-sm">fernandomenesesda@gmail.com</p>
-                </div>
+                <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center group-hover:bg-accent/20 transition-colors"><i class="bi bi-envelope text-accent"></i></div>
+                <div><p class="font-mono text-xs text-slate-500 uppercase tracking-widest">Email</p><p class="text-slate-300 text-sm">fernandomenesesda@gmail.com</p></div>
               </div>
               <div class="flex items-center gap-4 group">
-                <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center group-hover:bg-accent/20 transition-colors">
-                  <i class="bi bi-phone text-accent"></i>
-                </div>
-                <div>
-                  <p class="font-mono text-xs text-slate-500 uppercase tracking-widest">Teléfono</p>
-                  <p class="text-slate-300 text-sm">+57 313 367 7048</p>
-                </div>
+                <div class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center group-hover:bg-accent/20 transition-colors"><i class="bi bi-phone text-accent"></i></div>
+                <div><p class="font-mono text-xs text-slate-500 uppercase tracking-widest">Teléfono</p><p class="text-slate-300 text-sm">+57 313 367 7048</p></div>
               </div>
             </div>
           </div>
-
-          <!-- Form -->
           <div class="lg:col-span-3 reveal" style="transition-delay:.15s">
             <form id="contact-form" class="space-y-5">
               <div class="grid sm:grid-cols-2 gap-5">
-                <div>
-                  <label class="block font-mono text-xs text-slate-500 uppercase tracking-widest mb-2">Su nombre</label>
-                  <input type="text" name="user_name" class="form-input" required>
-                </div>
-                <div>
-                  <label class="block font-mono text-xs text-slate-500 uppercase tracking-widest mb-2">Su correo</label>
-                  <input type="email" name="user_email" class="form-input" required>
-                </div>
+                <div><label class="block font-mono text-xs text-slate-500 uppercase tracking-widest mb-2">Su nombre</label><input type="text" name="user_name" class="form-input" required></div>
+                <div><label class="block font-mono text-xs text-slate-500 uppercase tracking-widest mb-2">Su correo</label><input type="email" name="user_email" class="form-input" required></div>
               </div>
-              <div>
-                <label class="block font-mono text-xs text-slate-500 uppercase tracking-widest mb-2">Asunto</label>
-                <input type="text" name="subject" class="form-input" required>
-              </div>
-              <div>
-                <label class="block font-mono text-xs text-slate-500 uppercase tracking-widest mb-2">Mensaje</label>
-                <textarea name="message" rows="6" class="form-input resize-none" required></textarea>
-              </div>
-
+              <div><label class="block font-mono text-xs text-slate-500 uppercase tracking-widest mb-2">Asunto</label><input type="text" name="subject" class="form-input" required></div>
+              <div><label class="block font-mono text-xs text-slate-500 uppercase tracking-widest mb-2">Mensaje</label><textarea name="message" rows="6" class="form-input resize-none" required></textarea></div>
               <div id="form-loading" class="hidden font-mono text-xs text-slate-500 text-center py-2">Enviando...</div>
               <div id="form-error" class="hidden font-mono text-xs text-red-400 text-center py-2"></div>
-              <div id="form-success" class="hidden font-mono text-xs text-green-400 text-center py-2">✓ Su mensaje ha sido enviado. ¡Gracias!</div>
-
-              <button type="submit" class="w-full py-3 bg-accent text-bg font-display font-bold text-sm tracking-widest uppercase rounded hover:bg-sky-400 transition-all glow-accent">
-                Enviar Mensaje
-              </button>
+              <div id="form-success" class="hidden font-mono text-xs text-green-400 text-center py-2">Su mensaje ha sido enviado. Gracias.</div>
+              <button type="submit" class="w-full py-3 bg-accent text-bg font-display font-bold text-sm tracking-widest uppercase rounded hover:bg-sky-400 transition-all glow-accent">Enviar Mensaje</button>
             </form>
           </div>
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- ===== FOOTER ===== -->
   <footer class="py-8 border-t border-white/5">
     <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
       <span class="font-display font-bold text-white">OM<span class="text-accent">.</span></span>
-      <p class="font-mono text-xs text-slate-600">© Omar Meneses <span id="year"></span> · Bogotá, Colombia</p>
+      <p class="font-mono text-xs text-slate-600">© Omar Meneses <span id="year"></span> - Bogotá, Colombia</p>
       <div class="flex items-center gap-4">
-        <a href="https://www.linkedin.com/in/omar-fernando-meneses-daza/" target="_blank" class="text-slate-600 hover:text-accent transition-colors text-lg"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://github.com/fernandomeneses99" target="_blank" class="text-slate-600 hover:text-accent transition-colors text-lg"><i class="bx bxl-github"></i></a>
-        <a href="https://wa.me/573133677048" target="_blank" class="text-slate-600 hover:text-accent transition-colors text-lg"><i class="bx bxl-whatsapp"></i></a>
+        <a href="https://www.linkedin.com/in/omar-fernando-meneses-daza/" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-accent transition-colors text-lg" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://github.com/fernandomeneses99" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-accent transition-colors text-lg" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+        <a href="https://wa.me/573133677048" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-accent transition-colors text-lg" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
       </div>
     </div>
   </footer>
 
-  <!-- Back to top -->
-  <a href="#hero" id="back-top" class="fixed bottom-6 right-6 w-10 h-10 rounded-full bg-accent text-bg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:scale-110 glow-accent z-50">
+  <a href="#hero" id="back-top" class="fixed bottom-6 right-6 w-10 h-10 rounded-full bg-accent text-bg flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 hover:scale-110 glow-accent z-50" aria-label="Volver arriba">
     <i class="bi bi-arrow-up text-sm font-bold"></i>
   </a>
 
-  <!-- ===== SCRIPTS ===== -->
   <script>
-    // Navbar scroll
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
       navbar.classList.toggle('scrolled', window.scrollY > 50);
       const backTop = document.getElementById('back-top');
-      if (window.scrollY > 400) {
-        backTop.style.opacity = '1';
-        backTop.style.pointerEvents = 'auto';
-      } else {
-        backTop.style.opacity = '0';
-        backTop.style.pointerEvents = 'none';
-      }
+      if (window.scrollY > 400) { backTop.style.opacity = '1'; backTop.style.pointerEvents = 'auto'; }
+      else { backTop.style.opacity = '0'; backTop.style.pointerEvents = 'none'; }
     });
 
-    // Mobile menu
     function toggleMenu() {
       const nav = document.getElementById('mobile-nav');
       const icon = document.getElementById('menu-icon');
@@ -1129,8 +616,8 @@
       icon.className = nav.classList.contains('open') ? 'bi bi-x-lg' : 'bi bi-list';
     }
 
-    // Typed effect
-    const words = ['Diseñador', 'Desarrollador', 'Freelancer'];
+    // Typed
+    const words = ['Desarrollador Web', 'Administrador de Virtualización Jr', 'Analista de Soporte TI'];
     let wi = 0, ci = 0, deleting = false;
     const el = document.getElementById('typed-text');
     function type() {
@@ -1142,7 +629,7 @@
         el.textContent = word.slice(0, --ci);
         if (ci === 0) { deleting = false; wi = (wi + 1) % words.length; }
       }
-      setTimeout(type, deleting ? 60 : 100);
+      setTimeout(type, deleting ? 45 : 90);
     }
     type();
 
@@ -1155,43 +642,21 @@
       return e;
     }
     document.getElementById('edad').textContent = calcularEdad('1999-12-02') + ' años';
-
-    // Year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Scroll reveal
+    // Reveal
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) { e.target.classList.add('visible'); }
-      });
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
     }, { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-    // Skill bars
-    const skillObs = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.querySelectorAll('.skill-fill').forEach(bar => {
-            bar.style.width = bar.dataset.width;
-          });
-          skillObs.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.3 });
-    document.querySelectorAll('#skills').forEach(el => skillObs.observe(el));
 
     // Accordion
     function toggleAcc(btn) {
       const content = btn.nextElementSibling;
       const isOpen = content.classList.contains('open');
-      // Close all
       document.querySelectorAll('.acc-content').forEach(c => c.classList.remove('open'));
       document.querySelectorAll('.acc-btn').forEach(b => b.classList.remove('open'));
-      // Open clicked if was closed
-      if (!isOpen) {
-        content.classList.add('open');
-        btn.classList.add('open');
-      }
+      if (!isOpen) { content.classList.add('open'); btn.classList.add('open'); }
     }
 
     // Portfolio filter
@@ -1201,14 +666,69 @@
         this.classList.add('active');
         const filter = this.dataset.filter;
         document.querySelectorAll('.portfolio-item').forEach(item => {
-          if (filter === '*' || item.classList.contains(filter)) {
-            item.classList.remove('hidden');
-          } else {
-            item.classList.add('hidden');
-          }
+          if (filter === '*' || item.classList.contains(filter)) item.classList.remove('hidden');
+          else item.classList.add('hidden');
         });
       });
     });
+
+    // Portfolio modal
+    const projects = {
+      pizzahouse: {
+        title: 'PizzaHouse',
+        category: 'Web',
+        image: 'assets/img/portfolio/portfolio-1.jpg',
+        description: 'Sitio web para restaurante. Incluye presentación del menú, secciones informativas y diseño orientado a la experiencia del usuario.',
+        link: 'https://fernandomeneses99.github.io/PizzaHouse/'
+      },
+      dolphin: {
+        title: 'Dolphin Telecomunicaciones',
+        category: 'Web',
+        image: 'assets/img/portfolio/dolphintele.jpg',
+        description: 'Sitio web corporativo para empresa de telecomunicaciones. Desarrollo orientado a presencia digital, servicios y contacto comercial.',
+        link: 'https://dolphintele.com/'
+      },
+      zentrosoft: {
+        title: 'ZentroSoft S.A.S',
+        category: 'Startup',
+        image: 'assets/img/portfolio/portfolio-details-3.png',
+        description: 'Proyecto de emprendimiento enfocado en desarrollo de software y soluciones digitales para gestión empresarial.',
+        link: 'https://zentrosoft.vercel.app/'
+      },
+      krokori: {
+        title: 'Krokori',
+        category: 'Web / App',
+        image: 'assets/img/portfolio/krokori-full.jpg',
+        description: 'Plataforma para gestión de restaurantes: menús, reservas y administración operativa.',
+        link: 'https://kinkfoodpizza.vercel.app/'
+      }
+    };
+
+    function openProject(id) {
+      const p = projects[id];
+      if (!p) return;
+      document.getElementById('modal-title').textContent = p.title;
+      document.getElementById('modal-category').textContent = p.category;
+      const img = document.getElementById('modal-image');
+      img.src = p.image;
+      img.alt = p.title;
+      const imgWrap = img.parentElement;
+      if (imgWrap) imgWrap.scrollTop = 0;
+      document.getElementById('modal-description').textContent = p.description;
+      document.getElementById('modal-link').href = p.link;
+      document.getElementById('project-modal').classList.add('open');
+      document.getElementById('project-modal').setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeProject() {
+      document.getElementById('project-modal').classList.remove('open');
+      document.getElementById('project-modal').setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+    document.getElementById('project-modal').addEventListener('click', function(e) {
+      if (e.target === this) closeProject();
+    });
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeProject(); });
 
     // EmailJS
     (function(){ emailjs.init("v9Gg4_hoWSHtFF_yI"); })();
@@ -1224,11 +744,10 @@
           this.reset();
         }, (err) => {
           document.getElementById('form-loading').classList.add('hidden');
-          document.getElementById('form-error').textContent = 'Error al enviar: ' + JSON.stringify(err);
+          document.getElementById('form-error').textContent = 'Error al enviar el mensaje. Intenta de nuevo.';
           document.getElementById('form-error').classList.remove('hidden');
         });
     });
   </script>
-
 </body>
 </html>

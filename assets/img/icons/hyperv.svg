@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Hyper-V">
+  <rect x="6" y="10" width="52" height="36" rx="3" fill="#0078D4"/>
+  <rect x="10" y="14" width="20" height="13" rx="1.5" fill="#ffffff" opacity="0.95"/>
+  <rect x="34" y="14" width="20" height="13" rx="1.5" fill="#ffffff" opacity="0.95"/>
+  <rect x="10" y="30" width="20" height="12" rx="1.5" fill="#ffffff" opacity="0.95"/>
+  <rect x="34" y="30" width="20" height="12" rx="1.5" fill="#ffffff" opacity="0.95"/>
+  <rect x="26" y="49" width="12" height="3" rx="1" fill="#0078D4"/>
+  <rect x="20" y="52" width="24" height="2.5" rx="1" fill="#0078D4"/>
+</svg>
